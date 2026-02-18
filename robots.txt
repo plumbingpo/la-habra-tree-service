@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://lahabratreeservice.com/sitemap.xml
